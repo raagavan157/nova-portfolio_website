@@ -1,0 +1,29 @@
+PRODUCT LISTING COPY — NOVA
+
+Title: Nova — Minimal Personal Portfolio Website Template
+
+Short description:
+A clean, responsive portfolio template for designers, developers, freelancers and creatives.
+Showcase your introduction, services, selected projects, background and contact details with
+a modern editorial layout and soft green accents. Built with HTML, CSS and vanilla JavaScript.
+
+Included pages:
+1. Home
+2. About
+3. Projects (with category filters)
+4. Contact
+
+Features:
+- Responsive desktop, tablet and mobile layouts
+- Mobile navigation toggle
+- Project category filtering
+- Contact mailto form demo
+- CSS variables for easy color changes
+- Keyboard focus styling and reduced-motion support
+- No framework or build step
+
+File types: HTML, CSS, JavaScript, TXT, PNG
+
+Important: This is a starter template. Review and replace all sample portfolio content before
+commercial release. Confirm marketplace category, submission rules, preview requirements,
+license details and seller eligibility before uploading.
